@@ -1,0 +1,15 @@
+C:\Users\Saad\Documents\NetBeansProjects\GamingTournament\src\main\java\com\gamingtournament\MainApp.java
+C:\Users\Saad\Documents\NetBeansProjects\GamingTournament\src\main\java\com\tournament\manager\core\TournamentManager.java
+C:\Users\Saad\Documents\NetBeansProjects\GamingTournament\src\main\java\com\tournament\manager\interfaces\TournamentOperations.java
+C:\Users\Saad\Documents\NetBeansProjects\GamingTournament\src\main\java\com\tournament\manager\models\Group.java
+C:\Users\Saad\Documents\NetBeansProjects\GamingTournament\src\main\java\com\tournament\manager\models\GroupStanding.java
+C:\Users\Saad\Documents\NetBeansProjects\GamingTournament\src\main\java\com\tournament\manager\models\Match.java
+C:\Users\Saad\Documents\NetBeansProjects\GamingTournament\src\main\java\com\tournament\manager\models\Player.java
+C:\Users\Saad\Documents\NetBeansProjects\GamingTournament\src\main\java\com\tournament\manager\models\RegisteredPlayer.java
+C:\Users\Saad\Documents\NetBeansProjects\GamingTournament\src\main\java\com\tournament\manager\ui\BracketPanel.java
+C:\Users\Saad\Documents\NetBeansProjects\GamingTournament\src\main\java\com\tournament\manager\ui\GroupStagePanel.java
+C:\Users\Saad\Documents\NetBeansProjects\GamingTournament\src\main\java\com\tournament\manager\ui\KnockoutPanel.java
+C:\Users\Saad\Documents\NetBeansProjects\GamingTournament\src\main\java\com\tournament\manager\ui\MainFrame.java
+C:\Users\Saad\Documents\NetBeansProjects\GamingTournament\src\main\java\com\tournament\manager\ui\RegistrationPanel.java
+C:\Users\Saad\Documents\NetBeansProjects\GamingTournament\src\main\java\com\tournament\manager\ui\TournamentInfoPanel.java
+C:\Users\Saad\Documents\NetBeansProjects\GamingTournament\src\main\java\com\tournament\manager\utils\FileManager.java
